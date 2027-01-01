@@ -51,7 +51,7 @@
     "demo": "vite",
     "format": "biome format --write .",
     "lint": "biome lint .",
-    "check": "biome check --write .",
+    "check": "npx biome ci . && npx tsc --noEmit && npm run build && npm test",
     "build": "tsdown",
     "test": "vitest run",
     "test:watch": "vitest",
